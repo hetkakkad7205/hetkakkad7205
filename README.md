@@ -143,15 +143,8 @@ An online shopping application for discovering and purchasing flowers and floral
 <div align="center">
 
 <img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=hetkakkad7205&show_icons=true&theme=tokyonight&hide_border=true&bg_color=091426&title_color=009DFF&icon_color=9655F5&text_color=FFFFFF"/>
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=hetkakkad7205&layout=compact&theme=tokyonight&hide_border=true&bg_color=091426&title_color=009DFF&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="65%"
-src="https://streak-stats.demolab.com?user=hetkakkad7205&theme=tokyonight&hide_border=true&background=091426&ring=009DFF&fire=9655F5&currStreakLabel=009DFF"/>
+src="https://github-stats-extended.vercel.app/api?username=hetkakkad7205&show_icons=true&theme=tokyonight&hide_border=true"
+/>
 
 </div>
 
@@ -164,7 +157,7 @@ src="https://streak-stats.demolab.com?user=hetkakkad7205&theme=tokyonight&hide_b
 <div align="center">
 
 <img width="100%"
-src="https://github-readme-activity-graph.vercel.app/graph?username=hetkakkad7205&bg_color=091426&color=38BDF8&line=9655F5&point=FFFFFF&area=true&hide_border=true"
+src="https://github-act-graph.rodriaum.com/graph?username=hetkakkad7205&theme=tokyo-night&hide_border=true"
 alt="Contribution Activity"/>
 
 </div>
