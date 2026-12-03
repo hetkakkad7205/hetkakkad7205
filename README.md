@@ -142,7 +142,7 @@ An online shopping application for discovering and purchasing flowers and floral
 
 <div align="center">
 
-<img width="49%"
+<img width="100%"
 src="https://github-stats-extended.vercel.app/api?username=hetkakkad7205&show_icons=true&theme=tokyonight&hide_border=true"
 />
 
