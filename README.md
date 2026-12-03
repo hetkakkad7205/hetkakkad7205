@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="Code. Create. Innovate..png"
+<img src="CodeCreateInnovate_GitHub.jpeg"
      width="100%"
      alt="Code. Create. Innovate."/>
 
