@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=009DFF&center=true&vCenter=true&width=700&lines=Software+Developer;Data+Science+Enthusiast;AI+%26+Machine+Learning+Explorer;Building+Ideas+into+Digital+Experiences"
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=009DFF&center=true&vCenter=true&width=700&lines=FullStack+Developer;Data+Science+Enthusiast;AI+%26+Machine+Learning+Explorer;Building+Ideas+into+Digital+Experiences"
 alt="Typing SVG"/>
 
 <br/><br/>
