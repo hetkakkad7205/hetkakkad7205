@@ -86,38 +86,142 @@ I love transforming creative ideas into meaningful digital experiences through p
 
 ---
 
-<!-- ================= PROJECTS ====================== -->
+
+<!-- ================= PROJECT SHOWCASE ================== -->
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
+*Turning ideas into innovative digital experiences.*
+
+</div>
+
+---
+
+<!-- ================= FURSENSE AI ======================= -->
+
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
+
+<img src="assets/projects/fursense.png"
+     width="100%"
+     alt="FurSense AI Project Screenshot"/>
+
+</td>
+
+<td width="55%" valign="middle">
+
 ### 🐾 FurSense AI
+
 **AI-Based Pet Personality and Behaviour Detection**
 
-A deep learning application that classifies pet behaviour using image processing and Convolutional Neural Networks.
+An AI-powered application that classifies pet behaviour using image processing and Convolutional Neural Networks.
 
-**Tech:** Python | TensorFlow | Keras | CNN | Flask
+**Key Features**
+- Image preprocessing
+- CNN-based behaviour classification
+- Multiple behaviour categories
+- Interactive Flask interface
+
+**Tech Stack**
+
+`Python` `TensorFlow` `Keras` `CNN` `Flask`
+
+<a href="YOUR_FURSENSE_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ================= BAKEAURA ========================= -->
+
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
+
+<img src="assets/projects/bakeaura.png"
+     width="100%"
+     alt="BakeAura Project Screenshot"/>
+
+</td>
+
+<td width="55%" valign="middle">
 
 ### 🎂 BakeAura
+
 **Custom Cake Ordering Platform**
 
-An e-commerce platform that allows customers to explore cakes and place customized cake orders.
+A full-stack e-commerce platform that allows customers to explore cakes, customize orders and enjoy a convenient online shopping experience.
 
-**Tech:** PHP | Laravel | MySQL | HTML | CSS | JavaScript
+**Key Features**
+- Custom cake ordering
+- Product management
+- Customer authentication
+- Admin dashboard
+- Order management
+
+**Tech Stack**
+
+`PHP` `Laravel` `MySQL` `HTML` `CSS` `JavaScript`
+
+<a href="https://github.com/hetkakkad7205/bakeaura">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ================= FLOREVA ========================== -->
+
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
+
+<img src="assets/projects/floreva.png"
+     width="100%"
+     alt="Floreva Project Screenshot"/>
+
+</td>
+
+<td width="55%" valign="middle">
 
 ### 🌸 Floreva
+
 **Online Flower Shopping Platform**
 
-An online shopping application for discovering and purchasing flowers and floral arrangements.
+An online shopping application designed to make discovering and purchasing beautiful flowers and floral arrangements simple and convenient.
 
-**Tech:** PHP | MySQL | HTML | CSS | JavaScript
+**Key Features**
+- Flower collections
+- Product browsing
+- Shopping cart
+- Customer and admin panels
+- Order management
 
+**Tech Stack**
 
+`PHP` `MySQL` `HTML` `CSS` `JavaScript`
+
+<a href="YOUR_FLOREVA_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ================= END PROJECTS ===================== -->
 
 
 
