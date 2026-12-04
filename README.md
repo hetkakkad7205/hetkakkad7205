@@ -108,6 +108,12 @@ I love transforming creative ideas into meaningful digital experiences through p
 <img src="FurSenseAI.jpeg"
      width="100%"
      alt="FurSense AI Project Screenshot"/>
+<img src="Chatbot.jpeg"
+     width="100%"
+     alt="FurSense AI Project Screenshot"/>
+<img src="MoodHistory.jpeg"
+     width="100%"
+     alt="FurSense AI Project Screenshot"/>
 
 </td>
 
