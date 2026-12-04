@@ -155,6 +155,7 @@ An AI-powered application that classifies pet behaviour using image processing a
 <img src="BakeAura.png"
      width="100%"
      alt="BakeAura Project Screenshot"/>
+
 <img src="BakeAura_Menu.png"
      width="100%"
      alt="BakeAura Project Screenshot"/>
@@ -197,6 +198,12 @@ A full-stack e-commerce platform that allows customers to explore cakes, customi
 <td width="45%" valign="middle">
 
 <img src="Floreva.png"
+     width="100%"
+     alt="Floreva Project Screenshot"/>
+<img src="Floreva_Boutique.png"
+     width="100%"
+     alt="Floreva Project Screenshot"/>
+<img src="Floreva_Gallery.png"
      width="100%"
      alt="Floreva Project Screenshot"/>
 
