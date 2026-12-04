@@ -145,7 +145,11 @@ An AI-powered application that classifies pet behaviour using image processing a
 <tr>
 <td width="45%" valign="middle">
 
+
 <img src="BakeAura.png"
+     width="100%"
+     alt="BakeAura Project Screenshot"/>
+<img src="BakeAura_Menu.png"
      width="100%"
      alt="BakeAura Project Screenshot"/>
 
