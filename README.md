@@ -105,7 +105,7 @@ I love transforming creative ideas into meaningful digital experiences through p
 <tr>
 <td width="45%" valign="middle">
 
-<img src="assets/projects/fursense.png"
+<img src="FurSenseAI.jpeg"
      width="100%"
      alt="FurSense AI Project Screenshot"/>
 
@@ -145,7 +145,7 @@ An AI-powered application that classifies pet behaviour using image processing a
 <tr>
 <td width="45%" valign="middle">
 
-<img src="assets/projects/bakeaura.png"
+<img src="BakeAura.png"
      width="100%"
      alt="BakeAura Project Screenshot"/>
 
@@ -186,7 +186,7 @@ A full-stack e-commerce platform that allows customers to explore cakes, customi
 <tr>
 <td width="45%" valign="middle">
 
-<img src="assets/projects/floreva.png"
+<img src="Floreva.png"
      width="100%"
      alt="Floreva Project Screenshot"/>
 
