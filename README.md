@@ -256,7 +256,10 @@ An online shopping application designed to make discovering and purchasing beaut
 <tr>
 <td width="45%" valign="middle">
 
-<img src="ChocolateSales.png" width="100%" alt="Chocolate Sales Analysis"/>
+<img src="Sales Dashboard.jpeg" width="100%" alt="Chocolate Sales Analysis"/>
+<img src="Sales Analysis.jpeg" width="100%" alt="Chocolate Sales Analysis"/>
+<img src="Sales Prediction.jpeg" width="100%" alt="Chocolate Sales Analysis"/>
+
 
 </td>
 <td width="55%" valign="middle">
@@ -279,7 +282,7 @@ A data science project focused on analyzing chocolate sales data, identifying sa
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
-<a href="YOUR_CHOCOLATE_REPOSITORY_LINK">
+<a href="https://github.com/hetkakkad7205/chocolate-sales-predictor">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 
@@ -295,7 +298,8 @@ A data science project focused on analyzing chocolate sales data, identifying sa
 <tr>
 <td width="45%" valign="middle">
 
-<img src="StudentPerformance.png" width="100%" alt="Student Performance Prediction"/>
+<img src="Score Analysis.jpeg" width="100%" alt="Student Performance Prediction"/>
+<img src="Score Predictor.jpeg" width="100%" alt="Student Performance Prediction"/>
 
 </td>
 <td width="55%" valign="middle">
@@ -318,7 +322,7 @@ A machine learning project that analyzes students' study patterns and predicts a
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
-<a href="YOUR_STUDENT_REPOSITORY_LINK">
+<a href="https://github.com/hetkakkad7205/study-hours-marks-prediction">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 
@@ -334,7 +338,8 @@ A machine learning project that analyzes students' study patterns and predicts a
 <tr>
 <td width="45%" valign="middle">
 
-<img src="CustomerChurn.png" width="100%" alt="Customer Churn Prediction"/>
+<img src="CustomerChurn Prediction.jpeg" width="100%" alt="Customer Churn Prediction"/>
+<img src="Churn Analysis.jpeg" width="100%" alt="Customer Churn Prediction"/>
 
 </td>
 <td width="55%" valign="middle">
