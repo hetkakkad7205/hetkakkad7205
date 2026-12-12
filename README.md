@@ -239,29 +239,27 @@ An online shopping application designed to make discovering and purchasing beaut
 ---
 
 
-\<!-- ================= DATA SCIENCE PROJECTS ================= -->
+ 
+<!-- ================= DATA SCIENCE PROJECTS ================= -->
 
 ## 📊 Data Science & Machine Learning Projects
 
-\<div align="center">
-
-*Transforming raw data into meaningful insights and intelligent predictions.*
-
-\</div>
+<div align="center">
+  <i>Transforming raw data into meaningful insights and intelligent predictions.</i>
+</div>
 
 ---
 
-\<!-- ================= CHOCOLATE SALES ================= -->
+<!-- ================= CHOCOLATE SALES ================= -->
 
-\<table width="100%"> \<tr> \<td width="45%" valign="middle">
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
 
-\<img src="ChocolateSales.png"
-&#x20; width="100%"
-&#x20; alt="Chocolate Sales Analysis Dashboard"/>
+<img src="ChocolateSales.png" width="100%" alt="Chocolate Sales Analysis"/>
 
-\</td>
-
-\<td width="55%" valign="middle">
+</td>
+<td width="55%" valign="middle">
 
 ### 🍫 Chocolate Sales Analysis
 
@@ -270,7 +268,6 @@ An online shopping application designed to make discovering and purchasing beaut
 A data science project focused on analyzing chocolate sales data, identifying sales patterns and predicting sales using Linear Regression.
 
 **Key Features**
-
 - Sales data cleaning and preprocessing
 - Exploratory Data Analysis (EDA)
 - Sales trend visualization
@@ -282,23 +279,26 @@ A data science project focused on analyzing chocolate sales data, identifying sa
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
-\<a href="YOUR_CHOCOLATE_REPOSITORY_LINK"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="YOUR_CHOCOLATE_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ================= STUDENT PERFORMANCE ================= -->
+<!-- ================= STUDENT PERFORMANCE ================= -->
 
-\<table width="100%"> \<tr> \<td width="45%" valign="middle">
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
 
-\<img src="StudentPerformance.png"   width="100%"   alt="Student Study Hours and Marks Prediction"/>
+<img src="StudentPerformance.png" width="100%" alt="Student Performance Prediction"/>
 
-\</td>
-
-\<td width="55%" valign="middle">
+</td>
+<td width="55%" valign="middle">
 
 ### 🎓 Student Study Hours & Marks Prediction
 
@@ -307,7 +307,6 @@ A data science project focused on analyzing chocolate sales data, identifying sa
 A machine learning project that analyzes students' study patterns and predicts academic performance using a Random Forest Regression model.
 
 **Key Features**
-
 - Student dataset preprocessing
 - Study hours and marks analysis
 - Feature selection
@@ -319,25 +318,26 @@ A machine learning project that analyzes students' study patterns and predicts a
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
-\<a href="YOUR_STUDENT_REPOSITORY_LINK"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="YOUR_STUDENT_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ================= CUSTOMER CHURN ================= -->
+<!-- ================= CUSTOMER CHURN ================= -->
 
-\<table width="100%">
-\<tr>
-\<td width="45%" valign="middle">
+<table width="100%">
+<tr>
+<td width="45%" valign="middle">
 
-\<img src="CustomerChurn.png"
-&#x20; width="100%"
-&#x20; alt="Customer Churn Prediction Project"/>
+<img src="CustomerChurn.png" width="100%" alt="Customer Churn Prediction"/>
 
-\</td>
-
-\<td width="55%" valign="middle">
+</td>
+<td width="55%" valign="middle">
 
 ### 📉 Customer Churn Prediction
 
@@ -346,7 +346,6 @@ A machine learning project that analyzes students' study patterns and predicts a
 A predictive analytics project designed to identify customers who may discontinue a service using historical customer data and machine learning techniques.
 
 **Key Features**
-
 - Customer data preprocessing
 - Data cleaning and transformation
 - Exploratory Data Analysis
@@ -358,13 +357,18 @@ A predictive analytics project designed to identify customers who may discontinu
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
 
-\<a href="[https://github.com/hetkakkad7205/customer-churn-prediction](https://github.com/hetkakkad7205/customer-churn-prediction)"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/hetkakkad7205/customer-churn-prediction">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"/>
+</a>
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ================= END DATA SCIENCE PROJECTS ================= -->&#x20;
+<!-- ================= END DATA SCIENCE PROJECTS ================= -->
+
 
 
 <!-- ================= END PROJECTS ===================== -->
