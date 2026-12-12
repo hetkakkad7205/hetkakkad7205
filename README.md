@@ -238,6 +238,135 @@ An online shopping application designed to make discovering and purchasing beaut
 
 ---
 
+
+\<!-- ================= DATA SCIENCE PROJECTS ================= -->
+
+## 📊 Data Science & Machine Learning Projects
+
+\<div align="center">
+
+*Transforming raw data into meaningful insights and intelligent predictions.*
+
+\</div>
+
+---
+
+\<!-- ================= CHOCOLATE SALES ================= -->
+
+\<table width="100%"> \<tr> \<td width="45%" valign="middle">
+
+\<img src="ChocolateSales.png"
+&#x20; width="100%"
+&#x20; alt="Chocolate Sales Analysis Dashboard"/>
+
+\</td>
+
+\<td width="55%" valign="middle">
+
+### 🍫 Chocolate Sales Analysis
+
+**Sales Data Analysis & Prediction**
+
+A data science project focused on analyzing chocolate sales data, identifying sales patterns and predicting sales using Linear Regression.
+
+**Key Features**
+
+- Sales data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Sales trend visualization
+- Data-driven insights
+- Linear Regression model
+- Model performance evaluation
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
+
+\<a href="YOUR_CHOCOLATE_REPOSITORY_LINK"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<!-- ================= STUDENT PERFORMANCE ================= -->
+
+\<table width="100%"> \<tr> \<td width="45%" valign="middle">
+
+\<img src="StudentPerformance.png"   width="100%"   alt="Student Study Hours and Marks Prediction"/>
+
+\</td>
+
+\<td width="55%" valign="middle">
+
+### 🎓 Student Study Hours & Marks Prediction
+
+**Machine Learning-Based Student Performance Prediction**
+
+A machine learning project that analyzes students' study patterns and predicts academic performance using a Random Forest Regression model.
+
+**Key Features**
+
+- Student dataset preprocessing
+- Study hours and marks analysis
+- Feature selection
+- Random Forest Regression
+- Marks prediction
+- Model evaluation and visualization
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
+
+\<a href="YOUR_STUDENT_REPOSITORY_LINK"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \</tr> \</table>
+
+---
+
+\<!-- ================= CUSTOMER CHURN ================= -->
+
+\<table width="100%">
+\<tr>
+\<td width="45%" valign="middle">
+
+\<img src="CustomerChurn.png"
+&#x20; width="100%"
+&#x20; alt="Customer Churn Prediction Project"/>
+
+\</td>
+
+\<td width="55%" valign="middle">
+
+### 📉 Customer Churn Prediction
+
+**Machine Learning-Based Customer Retention Analysis**
+
+A predictive analytics project designed to identify customers who may discontinue a service using historical customer data and machine learning techniques.
+
+**Key Features**
+
+- Customer data preprocessing
+- Data cleaning and transformation
+- Exploratory Data Analysis
+- Customer churn pattern analysis
+- Machine Learning-based prediction
+- Model evaluation
+
+**Tech Stack**
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Scikit-learn`
+
+\<a href="[https://github.com/hetkakkad7205/customer-churn-prediction](https://github.com/hetkakkad7205/customer-churn-prediction)"> \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \</tr> \</table>
+
+---
+
+\<!-- ================= END DATA SCIENCE PROJECTS ================= -->&#x20;
+
+
 <!-- ================= END PROJECTS ===================== -->
 
 
