@@ -135,7 +135,7 @@ An AI-powered application that classifies pet behaviour using image processing a
 
 `Python` `TensorFlow` `Keras` `CNN` `Flask`
 
-<a href="YOUR_FURSENSE_REPOSITORY_LINK">
+<a href="https://github.com/hetkakkad7205/FurSense-AI">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
