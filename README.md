@@ -228,7 +228,7 @@ An online shopping application designed to make discovering and purchasing beaut
 
 `PHP` `MySQL` `HTML` `CSS` `JavaScript`
 
-<a href="YOUR_FLOREVA_REPOSITORY_LINK">
+<a href="https://github.com/hetkakkad7205/Floreva">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
